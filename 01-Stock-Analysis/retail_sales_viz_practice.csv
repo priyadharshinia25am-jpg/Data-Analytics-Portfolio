@@ -1,0 +1,201 @@
+Order_ID,Order_Date,Region,City,Sales_Channel,Category,Product,Units_Sold,Unit_Price_INR,Discount_Pct,Revenue_INR,Profit_INR,Customer_Rating
+ORD-1001,2026-01-01,East,Kolkata,Retail Partner,Fitness,Dumbbell Set,2,3100,10,5580.0,2580.0,4.3
+ORD-1002,2026-01-02,South,Bengaluru,Mobile App,Electronics,Smartwatch,22,4200,10,83160.0,36960.0,4.8
+ORD-1003,2026-01-02,West,Ahmedabad,Online Store,Fitness,Resistance Bands,13,600,5,7410.0,4810.0,3.8
+ORD-1004,2026-01-02,West,Pune,Mobile App,Fitness,Dumbbell Set,18,3100,5,53010.0,26010.0,4.7
+ORD-1005,2026-01-03,East,Bhubaneswar,Online Store,Electronics,Wireless Earbuds,9,2500,5,21375.0,10575.0,4.5
+ORD-1006,2026-01-04,East,Bhubaneswar,Mobile App,Home,Air Purifier,6,8500,0,51000.0,23400.0,4.2
+ORD-1007,2026-01-05,West,Mumbai,Online Store,Home,Desk Lamp,21,1200,0,25200.0,14700.0,4.3
+ORD-1008,2026-01-05,North,Jaipur,Retail Partner,Home,Desk Lamp,13,1200,0,15600.0,9100.0,4.5
+ORD-1009,2026-01-08,South,Coimbatore,Online Store,Electronics,Wireless Earbuds,9,2500,0,22500.0,11700.0,4.5
+ORD-1010,2026-01-09,East,Guwahati,Mobile App,Home,Desk Lamp,7,1200,0,8400.0,4900.0,4.2
+ORD-1011,2026-01-09,East,Bhubaneswar,Online Store,Electronics,Smartwatch,13,4200,5,51870.0,24570.0,4.1
+ORD-1012,2026-01-12,West,Ahmedabad,Online Store,Home,Air Purifier,16,8500,5,129200.0,55600.0,4.4
+ORD-1013,2026-01-12,South,Coimbatore,Online Store,Home,Desk Lamp,11,1200,5,12540.0,7040.0,4.4
+ORD-1014,2026-01-13,South,Chennai,Online Store,Fitness,Resistance Bands,13,600,5,7410.0,4810.0,4.8
+ORD-1015,2026-01-14,North,New Delhi,Online Store,Electronics,Smartwatch,10,4200,0,42000.0,21000.0,4.4
+ORD-1016,2026-01-14,East,Guwahati,Online Store,Fitness,Resistance Bands,13,600,10,7020.0,4420.0,3.7
+ORD-1017,2026-01-15,South,Coimbatore,Online Store,Electronics,Wireless Earbuds,4,2500,10,9000.0,4200.0,4.0
+ORD-1018,2026-01-15,East,Kolkata,Retail Partner,Home,Air Purifier,24,8500,0,204000.0,93600.0,4.5
+ORD-1019,2026-01-15,West,Mumbai,Online Store,Fitness,Yoga Mat,4,900,0,3600.0,2200.0,5.0
+ORD-1020,2026-01-15,South,Coimbatore,Online Store,Electronics,Bluetooth Speaker,20,1800,5,34200.0,17200.0,4.6
+ORD-1021,2026-01-15,West,Ahmedabad,Mobile App,Fitness,Yoga Mat,17,900,0,15300.0,9350.0,5.0
+ORD-1022,2026-01-18,North,Chandigarh,Mobile App,Fitness,Resistance Bands,7,600,0,4200.0,2800.0,5.0
+ORD-1023,2026-01-21,South,Chennai,Online Store,Home,Air Purifier,10,8500,10,76500.0,30500.0,4.4
+ORD-1024,2026-01-21,North,New Delhi,Online Store,Electronics,Smartwatch,1,4200,0,4200.0,2100.0,3.7
+ORD-1025,2026-01-21,North,Jaipur,Retail Partner,Electronics,Wireless Earbuds,17,2500,5,40375.0,19975.0,4.1
+ORD-1026,2026-01-22,South,Bengaluru,Online Store,Electronics,Bluetooth Speaker,17,1800,0,30600.0,16150.0,4.9
+ORD-1027,2026-01-24,West,Mumbai,Mobile App,Home,Air Purifier,10,8500,10,76500.0,30500.0,4.2
+ORD-1028,2026-01-27,East,Guwahati,Retail Partner,Home,Air Purifier,5,8500,0,42500.0,19500.0,4.0
+ORD-1029,2026-01-27,East,Kolkata,Mobile App,Fitness,Resistance Bands,13,600,10,7020.0,4420.0,4.7
+ORD-1030,2026-01-28,West,Ahmedabad,Retail Partner,Fitness,Dumbbell Set,11,3100,15,28985.0,12485.0,4.2
+ORD-1031,2026-01-28,East,Guwahati,Mobile App,Home,Air Purifier,4,8500,5,32300.0,13900.0,4.1
+ORD-1032,2026-01-28,West,Ahmedabad,Online Store,Home,Coffee Maker,5,3800,0,19000.0,9500.0,3.8
+ORD-1033,2026-01-28,West,Ahmedabad,Online Store,Electronics,Smartwatch,3,4200,5,11970.0,5670.0,4.4
+ORD-1034,2026-01-29,North,Jaipur,Online Store,Fitness,Resistance Bands,23,600,5,13110.0,8510.0,4.1
+ORD-1035,2026-01-30,East,Bhubaneswar,Mobile App,Electronics,Bluetooth Speaker,18,1800,0,32400.0,17100.0,5.0
+ORD-1036,2026-02-02,North,Jaipur,Mobile App,Fitness,Yoga Mat,1,900,0,900.0,550.0,4.3
+ORD-1037,2026-02-02,North,Jaipur,Mobile App,Fitness,Yoga Mat,4,900,15,3060.0,1660.0,4.5
+ORD-1038,2026-02-04,East,Bhubaneswar,Mobile App,Electronics,Wireless Earbuds,14,2500,5,33250.0,16450.0,5.0
+ORD-1039,2026-02-04,North,Jaipur,Mobile App,Fitness,Dumbbell Set,18,3100,5,53010.0,26010.0,4.2
+ORD-1040,2026-02-05,West,Ahmedabad,Retail Partner,Fitness,Dumbbell Set,21,3100,10,58590.0,27090.0,4.6
+ORD-1041,2026-02-06,East,Guwahati,Online Store,Home,Desk Lamp,24,1200,5,27360.0,15360.0,4.7
+ORD-1042,2026-02-07,North,Jaipur,Mobile App,Electronics,Bluetooth Speaker,23,1800,0,41400.0,21850.0,5.0
+ORD-1043,2026-02-08,South,Coimbatore,Retail Partner,Fitness,Dumbbell Set,9,3100,0,27900.0,14400.0,4.5
+ORD-1044,2026-02-09,East,Bhubaneswar,Mobile App,Fitness,Yoga Mat,14,900,0,12600.0,7700.0,4.5
+ORD-1045,2026-02-10,South,Chennai,Mobile App,Fitness,Resistance Bands,1,600,0,600.0,400.0,4.1
+ORD-1046,2026-02-10,West,Ahmedabad,Online Store,Fitness,Dumbbell Set,5,3100,0,15500.0,8000.0,4.9
+ORD-1047,2026-02-11,South,Bengaluru,Retail Partner,Electronics,Smartwatch,23,4200,5,91770.0,43470.0,4.3
+ORD-1048,2026-02-13,East,Guwahati,Online Store,Fitness,Resistance Bands,23,600,0,13800.0,9200.0,3.7
+ORD-1049,2026-02-13,North,Jaipur,Mobile App,Fitness,Resistance Bands,17,600,15,8670.0,5270.0,4.5
+ORD-1050,2026-02-14,South,Bengaluru,Retail Partner,Electronics,Wireless Earbuds,24,2500,5,57000.0,28200.0,4.3
+ORD-1051,2026-02-14,East,Guwahati,Online Store,Electronics,Smartwatch,3,4200,0,12600.0,6300.0,5.0
+ORD-1052,2026-02-17,North,Jaipur,Online Store,Fitness,Resistance Bands,15,600,5,8550.0,5550.0,3.4
+ORD-1053,2026-02-17,North,Chandigarh,Retail Partner,Fitness,Resistance Bands,21,600,0,12600.0,8400.0,4.7
+ORD-1054,2026-02-18,South,Chennai,Retail Partner,Electronics,Smartwatch,22,4200,5,87780.0,41580.0,3.8
+ORD-1055,2026-02-19,East,Kolkata,Mobile App,Fitness,Yoga Mat,5,900,5,4275.0,2525.0,5.0
+ORD-1056,2026-02-20,North,Chandigarh,Mobile App,Electronics,Smartwatch,17,4200,10,64260.0,28560.0,4.6
+ORD-1057,2026-02-20,West,Ahmedabad,Online Store,Electronics,Wireless Earbuds,3,2500,0,7500.0,3900.0,4.8
+ORD-1058,2026-02-20,South,Coimbatore,Retail Partner,Electronics,Smartwatch,14,4200,0,58800.0,29400.0,3.5
+ORD-1059,2026-02-21,North,New Delhi,Online Store,Fitness,Dumbbell Set,21,3100,0,65100.0,33600.0,4.0
+ORD-1060,2026-02-21,North,Chandigarh,Mobile App,Fitness,Dumbbell Set,11,3100,0,34100.0,17600.0,4.0
+ORD-1061,2026-02-22,South,Chennai,Retail Partner,Electronics,Wireless Earbuds,24,2500,5,57000.0,28200.0,4.8
+ORD-1062,2026-02-22,East,Kolkata,Retail Partner,Fitness,Yoga Mat,17,900,0,15300.0,9350.0,4.0
+ORD-1063,2026-02-22,West,Ahmedabad,Mobile App,Electronics,Smartwatch,10,4200,15,35700.0,14700.0,3.7
+ORD-1064,2026-02-23,East,Kolkata,Online Store,Home,Coffee Maker,14,3800,5,50540.0,23940.0,4.1
+ORD-1065,2026-02-23,North,New Delhi,Mobile App,Home,Air Purifier,10,8500,15,72250.0,26250.0,4.5
+ORD-1066,2026-02-23,West,Pune,Online Store,Electronics,Bluetooth Speaker,3,1800,0,5400.0,2850.0,3.5
+ORD-1067,2026-02-24,North,Jaipur,Online Store,Electronics,Smartwatch,19,4200,5,75810.0,35910.0,4.3
+ORD-1068,2026-02-27,North,Jaipur,Online Store,Electronics,Bluetooth Speaker,23,1800,0,41400.0,21850.0,3.8
+ORD-1069,2026-02-28,South,Chennai,Online Store,Home,Coffee Maker,15,3800,0,57000.0,28500.0,3.8
+ORD-1070,2026-02-28,East,Guwahati,Online Store,Home,Coffee Maker,22,3800,5,79420.0,37620.0,4.7
+ORD-1071,2026-03-01,South,Chennai,Retail Partner,Electronics,Smartwatch,2,4200,0,8400.0,4200.0,3.7
+ORD-1072,2026-03-03,North,Jaipur,Mobile App,Fitness,Resistance Bands,7,600,5,3990.0,2590.0,4.0
+ORD-1073,2026-03-03,South,Coimbatore,Online Store,Electronics,Smartwatch,17,4200,5,67830.0,32130.0,4.3
+ORD-1074,2026-03-03,East,Bhubaneswar,Retail Partner,Electronics,Smartwatch,14,4200,15,49980.0,20580.0,4.7
+ORD-1075,2026-03-03,North,Jaipur,Online Store,Fitness,Resistance Bands,22,600,5,12540.0,8140.0,4.6
+ORD-1076,2026-03-04,South,Chennai,Retail Partner,Fitness,Resistance Bands,21,600,0,12600.0,8400.0,3.9
+ORD-1077,2026-03-04,North,Chandigarh,Online Store,Fitness,Resistance Bands,5,600,0,3000.0,2000.0,4.4
+ORD-1078,2026-03-05,South,Chennai,Mobile App,Electronics,Smartwatch,19,4200,0,79800.0,39900.0,4.4
+ORD-1079,2026-03-06,South,Coimbatore,Mobile App,Fitness,Dumbbell Set,19,3100,10,53010.0,24510.0,3.9
+ORD-1080,2026-03-07,East,Guwahati,Mobile App,Fitness,Yoga Mat,15,900,10,12150.0,6900.0,5.0
+ORD-1081,2026-03-12,East,Guwahati,Online Store,Home,Air Purifier,13,8500,5,104975.0,45175.0,4.2
+ORD-1082,2026-03-12,East,Kolkata,Online Store,Electronics,Bluetooth Speaker,16,1800,0,28800.0,15200.0,4.2
+ORD-1083,2026-03-13,South,Bengaluru,Retail Partner,Electronics,Bluetooth Speaker,7,1800,5,11970.0,6020.0,4.2
+ORD-1084,2026-03-13,South,Chennai,Online Store,Fitness,Dumbbell Set,18,3100,5,53010.0,26010.0,4.1
+ORD-1085,2026-03-14,North,New Delhi,Online Store,Fitness,Resistance Bands,19,600,0,11400.0,7600.0,4.7
+ORD-1086,2026-03-16,North,Chandigarh,Mobile App,Fitness,Resistance Bands,18,600,0,10800.0,7200.0,5.0
+ORD-1087,2026-03-16,North,New Delhi,Mobile App,Home,Air Purifier,14,8500,10,107100.0,42700.0,4.0
+ORD-1088,2026-03-22,North,Jaipur,Online Store,Fitness,Dumbbell Set,8,3100,0,24800.0,12800.0,4.4
+ORD-1089,2026-03-22,West,Pune,Online Store,Home,Air Purifier,15,8500,10,114750.0,45750.0,4.0
+ORD-1090,2026-03-22,South,Coimbatore,Online Store,Electronics,Wireless Earbuds,11,2500,5,26125.0,12925.0,3.8
+ORD-1091,2026-03-23,South,Coimbatore,Mobile App,Fitness,Dumbbell Set,19,3100,5,55955.0,27455.0,4.3
+ORD-1092,2026-03-25,East,Kolkata,Mobile App,Fitness,Resistance Bands,3,600,5,1710.0,1110.0,4.5
+ORD-1093,2026-03-25,North,Chandigarh,Online Store,Electronics,Bluetooth Speaker,20,1800,0,36000.0,19000.0,4.1
+ORD-1094,2026-03-27,North,Jaipur,Mobile App,Home,Air Purifier,7,8500,0,59500.0,27300.0,5.0
+ORD-1095,2026-03-28,East,Kolkata,Retail Partner,Fitness,Yoga Mat,12,900,0,10800.0,6600.0,4.3
+ORD-1096,2026-03-29,North,New Delhi,Online Store,Home,Desk Lamp,16,1200,5,18240.0,10240.0,4.3
+ORD-1097,2026-03-29,East,Kolkata,Mobile App,Fitness,Resistance Bands,17,600,0,10200.0,6800.0,5.0
+ORD-1098,2026-03-29,South,Coimbatore,Mobile App,Fitness,Resistance Bands,4,600,5,2280.0,1480.0,4.0
+ORD-1099,2026-03-30,South,Bengaluru,Mobile App,Electronics,Wireless Earbuds,6,2500,0,15000.0,7800.0,4.2
+ORD-1100,2026-03-30,West,Ahmedabad,Mobile App,Electronics,Wireless Earbuds,14,2500,0,35000.0,18200.0,4.6
+ORD-1101,2026-03-30,South,Chennai,Online Store,Fitness,Yoga Mat,9,900,5,7695.0,4545.0,4.1
+ORD-1102,2026-03-31,North,Chandigarh,Online Store,Fitness,Resistance Bands,22,600,5,12540.0,8140.0,4.3
+ORD-1103,2026-03-31,South,Chennai,Mobile App,Fitness,Resistance Bands,7,600,5,3990.0,2590.0,4.3
+ORD-1104,2026-04-02,North,New Delhi,Mobile App,Home,Desk Lamp,22,1200,0,26400.0,15400.0,4.1
+ORD-1105,2026-04-02,North,Chandigarh,Online Store,Electronics,Smartwatch,24,4200,0,100800.0,50400.0,4.4
+ORD-1106,2026-04-03,West,Mumbai,Online Store,Fitness,Resistance Bands,6,600,5,3420.0,2220.0,4.1
+ORD-1107,2026-04-05,North,New Delhi,Mobile App,Fitness,Resistance Bands,12,600,0,7200.0,4800.0,4.3
+ORD-1108,2026-04-06,South,Chennai,Online Store,Electronics,Smartwatch,22,4200,5,87780.0,41580.0,4.4
+ORD-1109,2026-04-06,South,Chennai,Mobile App,Electronics,Wireless Earbuds,21,2500,0,52500.0,27300.0,4.7
+ORD-1110,2026-04-06,East,Guwahati,Mobile App,Home,Desk Lamp,2,1200,0,2400.0,1400.0,3.6
+ORD-1111,2026-04-09,South,Bengaluru,Retail Partner,Home,Coffee Maker,17,3800,0,64600.0,32300.0,4.0
+ORD-1112,2026-04-10,East,Guwahati,Mobile App,Home,Desk Lamp,23,1200,0,27600.0,16100.0,4.4
+ORD-1113,2026-04-11,South,Bengaluru,Retail Partner,Electronics,Bluetooth Speaker,4,1800,0,7200.0,3800.0,5.0
+ORD-1114,2026-04-11,South,Bengaluru,Mobile App,Fitness,Yoga Mat,12,900,0,10800.0,6600.0,4.6
+ORD-1115,2026-04-13,East,Kolkata,Online Store,Home,Air Purifier,11,8500,0,93500.0,42900.0,5.0
+ORD-1116,2026-04-13,West,Ahmedabad,Retail Partner,Home,Air Purifier,24,8500,0,204000.0,93600.0,4.8
+ORD-1117,2026-04-13,West,Mumbai,Retail Partner,Electronics,Bluetooth Speaker,16,1800,0,28800.0,15200.0,4.4
+ORD-1118,2026-04-13,South,Chennai,Mobile App,Home,Desk Lamp,23,1200,5,26220.0,14720.0,4.0
+ORD-1119,2026-04-14,West,Ahmedabad,Mobile App,Electronics,Smartwatch,21,4200,5,83790.0,39690.0,4.3
+ORD-1120,2026-04-14,East,Kolkata,Online Store,Home,Coffee Maker,14,3800,0,53200.0,26600.0,4.0
+ORD-1121,2026-04-14,East,Guwahati,Retail Partner,Electronics,Wireless Earbuds,13,2500,0,32500.0,16900.0,4.4
+ORD-1122,2026-04-16,South,Bengaluru,Online Store,Electronics,Smartwatch,18,4200,0,75600.0,37800.0,4.2
+ORD-1123,2026-04-17,North,Chandigarh,Retail Partner,Electronics,Smartwatch,8,4200,0,33600.0,16800.0,4.0
+ORD-1124,2026-04-18,South,Chennai,Online Store,Electronics,Bluetooth Speaker,13,1800,0,23400.0,12350.0,4.0
+ORD-1125,2026-04-18,West,Pune,Online Store,Electronics,Bluetooth Speaker,1,1800,0,1800.0,950.0,4.6
+ORD-1126,2026-04-21,North,Jaipur,Online Store,Home,Desk Lamp,3,1200,0,3600.0,2100.0,4.7
+ORD-1127,2026-04-21,East,Bhubaneswar,Online Store,Fitness,Dumbbell Set,6,3100,0,18600.0,9600.0,3.7
+ORD-1128,2026-04-23,North,Jaipur,Retail Partner,Home,Desk Lamp,7,1200,0,8400.0,4900.0,5.0
+ORD-1129,2026-04-23,West,Pune,Mobile App,Home,Desk Lamp,3,1200,0,3600.0,2100.0,4.2
+ORD-1130,2026-04-23,East,Guwahati,Mobile App,Home,Desk Lamp,9,1200,15,9180.0,4680.0,4.3
+ORD-1131,2026-04-23,North,Jaipur,Online Store,Fitness,Yoga Mat,17,900,5,14535.0,8585.0,4.6
+ORD-1132,2026-04-26,East,Guwahati,Mobile App,Home,Coffee Maker,7,3800,0,26600.0,13300.0,4.5
+ORD-1133,2026-04-27,West,Ahmedabad,Mobile App,Electronics,Bluetooth Speaker,17,1800,0,30600.0,16150.0,3.8
+ORD-1134,2026-04-28,East,Guwahati,Online Store,Electronics,Wireless Earbuds,6,2500,0,15000.0,7800.0,5.0
+ORD-1135,2026-05-01,East,Bhubaneswar,Retail Partner,Fitness,Dumbbell Set,13,3100,0,40300.0,20800.0,4.7
+ORD-1136,2026-05-01,South,Coimbatore,Mobile App,Home,Coffee Maker,11,3800,15,35530.0,14630.0,4.8
+ORD-1137,2026-05-02,West,Ahmedabad,Online Store,Electronics,Wireless Earbuds,8,2500,10,18000.0,8400.0,4.6
+ORD-1138,2026-05-03,North,New Delhi,Retail Partner,Fitness,Yoga Mat,1,900,0,900.0,550.0,4.9
+ORD-1139,2026-05-04,North,Jaipur,Mobile App,Electronics,Smartwatch,17,4200,0,71400.0,35700.0,4.8
+ORD-1140,2026-05-04,North,Jaipur,Mobile App,Home,Air Purifier,2,8500,0,17000.0,7800.0,5.0
+ORD-1141,2026-05-06,South,Chennai,Retail Partner,Electronics,Bluetooth Speaker,13,1800,0,23400.0,12350.0,4.1
+ORD-1142,2026-05-08,West,Ahmedabad,Mobile App,Fitness,Resistance Bands,3,600,15,1530.0,930.0,4.4
+ORD-1143,2026-05-09,North,Jaipur,Mobile App,Home,Air Purifier,24,8500,5,193800.0,83400.0,4.5
+ORD-1144,2026-05-09,East,Kolkata,Retail Partner,Home,Coffee Maker,12,3800,0,45600.0,22800.0,4.1
+ORD-1145,2026-05-09,East,Kolkata,Retail Partner,Electronics,Smartwatch,6,4200,15,21420.0,8820.0,4.3
+ORD-1146,2026-05-10,South,Chennai,Mobile App,Fitness,Dumbbell Set,23,3100,0,71300.0,36800.0,4.5
+ORD-1147,2026-05-10,West,Ahmedabad,Mobile App,Home,Desk Lamp,19,1200,0,22800.0,13300.0,3.6
+ORD-1148,2026-05-10,West,Ahmedabad,Retail Partner,Home,Desk Lamp,22,1200,0,26400.0,15400.0,4.8
+ORD-1149,2026-05-10,North,New Delhi,Retail Partner,Home,Coffee Maker,16,3800,5,57760.0,27360.0,4.2
+ORD-1150,2026-05-11,North,New Delhi,Mobile App,Home,Coffee Maker,4,3800,0,15200.0,7600.0,4.0
+ORD-1151,2026-05-11,West,Pune,Online Store,Home,Coffee Maker,6,3800,0,22800.0,11400.0,4.2
+ORD-1152,2026-05-11,East,Guwahati,Mobile App,Fitness,Dumbbell Set,22,3100,0,68200.0,35200.0,3.4
+ORD-1153,2026-05-11,North,Jaipur,Online Store,Electronics,Wireless Earbuds,1,2500,10,2250.0,1050.0,4.0
+ORD-1154,2026-05-12,East,Guwahati,Retail Partner,Home,Air Purifier,11,8500,10,84150.0,33550.0,4.3
+ORD-1155,2026-05-12,North,New Delhi,Online Store,Fitness,Dumbbell Set,2,3100,0,6200.0,3200.0,3.9
+ORD-1156,2026-05-12,East,Bhubaneswar,Online Store,Home,Coffee Maker,3,3800,10,10260.0,4560.0,4.0
+ORD-1157,2026-05-14,North,Jaipur,Online Store,Fitness,Resistance Bands,17,600,0,10200.0,6800.0,4.3
+ORD-1158,2026-05-14,North,Chandigarh,Mobile App,Fitness,Dumbbell Set,18,3100,0,55800.0,28800.0,3.5
+ORD-1159,2026-05-15,South,Chennai,Mobile App,Electronics,Wireless Earbuds,23,2500,10,51750.0,24150.0,4.1
+ORD-1160,2026-05-15,West,Ahmedabad,Mobile App,Fitness,Dumbbell Set,6,3100,0,18600.0,9600.0,3.6
+ORD-1161,2026-05-16,East,Kolkata,Retail Partner,Home,Desk Lamp,1,1200,5,1140.0,640.0,3.7
+ORD-1162,2026-05-16,East,Kolkata,Online Store,Electronics,Smartwatch,12,4200,0,50400.0,25200.0,4.4
+ORD-1163,2026-05-17,East,Bhubaneswar,Retail Partner,Home,Desk Lamp,12,1200,0,14400.0,8400.0,4.8
+ORD-1164,2026-05-17,South,Coimbatore,Mobile App,Electronics,Wireless Earbuds,12,2500,0,30000.0,15600.0,3.6
+ORD-1165,2026-05-19,North,New Delhi,Retail Partner,Home,Coffee Maker,19,3800,5,68590.0,32490.0,3.4
+ORD-1166,2026-05-22,South,Coimbatore,Retail Partner,Fitness,Yoga Mat,1,900,0,900.0,550.0,3.6
+ORD-1167,2026-05-23,East,Bhubaneswar,Online Store,Fitness,Resistance Bands,7,600,0,4200.0,2800.0,4.2
+ORD-1168,2026-05-26,West,Mumbai,Online Store,Electronics,Smartwatch,6,4200,0,25200.0,12600.0,4.7
+ORD-1169,2026-05-27,North,Jaipur,Mobile App,Home,Coffee Maker,2,3800,0,7600.0,3800.0,3.6
+ORD-1170,2026-05-30,West,Mumbai,Retail Partner,Electronics,Wireless Earbuds,14,2500,15,29750.0,12950.0,4.0
+ORD-1171,2026-05-31,East,Bhubaneswar,Mobile App,Fitness,Resistance Bands,2,600,0,1200.0,800.0,4.4
+ORD-1172,2026-05-31,North,Jaipur,Online Store,Fitness,Resistance Bands,3,600,0,1800.0,1200.0,4.6
+ORD-1173,2026-06-01,West,Mumbai,Online Store,Home,Coffee Maker,16,3800,0,60800.0,30400.0,4.3
+ORD-1174,2026-06-01,East,Bhubaneswar,Retail Partner,Home,Air Purifier,22,8500,0,187000.0,85800.0,4.7
+ORD-1175,2026-06-03,East,Guwahati,Online Store,Home,Desk Lamp,2,1200,5,2280.0,1280.0,4.9
+ORD-1176,2026-06-04,East,Guwahati,Mobile App,Home,Coffee Maker,22,3800,15,71060.0,29260.0,4.9
+ORD-1177,2026-06-06,South,Coimbatore,Online Store,Fitness,Dumbbell Set,23,3100,10,64170.0,29670.0,3.8
+ORD-1178,2026-06-07,South,Coimbatore,Mobile App,Electronics,Smartwatch,24,4200,15,85680.0,35280.0,4.5
+ORD-1179,2026-06-09,West,Ahmedabad,Online Store,Electronics,Wireless Earbuds,23,2500,5,54625.0,27025.0,3.5
+ORD-1180,2026-06-09,West,Mumbai,Retail Partner,Fitness,Resistance Bands,24,600,0,14400.0,9600.0,4.3
+ORD-1181,2026-06-10,West,Mumbai,Online Store,Electronics,Wireless Earbuds,8,2500,10,18000.0,8400.0,4.5
+ORD-1182,2026-06-11,South,Chennai,Online Store,Electronics,Bluetooth Speaker,3,1800,5,5130.0,2580.0,4.3
+ORD-1183,2026-06-11,West,Ahmedabad,Online Store,Fitness,Resistance Bands,22,600,0,13200.0,8800.0,4.5
+ORD-1184,2026-06-12,South,Bengaluru,Retail Partner,Electronics,Bluetooth Speaker,7,1800,5,11970.0,6020.0,3.9
+ORD-1185,2026-06-12,East,Bhubaneswar,Mobile App,Home,Coffee Maker,8,3800,0,30400.0,15200.0,4.3
+ORD-1186,2026-06-13,South,Coimbatore,Mobile App,Electronics,Wireless Earbuds,13,2500,0,32500.0,16900.0,4.4
+ORD-1187,2026-06-14,West,Ahmedabad,Mobile App,Electronics,Bluetooth Speaker,20,1800,10,32400.0,15400.0,4.2
+ORD-1188,2026-06-16,South,Coimbatore,Online Store,Home,Air Purifier,19,8500,0,161500.0,74100.0,4.7
+ORD-1189,2026-06-19,South,Coimbatore,Online Store,Home,Coffee Maker,22,3800,0,83600.0,41800.0,4.2
+ORD-1190,2026-06-19,North,New Delhi,Retail Partner,Electronics,Smartwatch,23,4200,0,96600.0,48300.0,4.5
+ORD-1191,2026-06-20,West,Ahmedabad,Retail Partner,Home,Desk Lamp,2,1200,0,2400.0,1400.0,4.7
+ORD-1192,2026-06-21,North,Jaipur,Mobile App,Home,Desk Lamp,8,1200,5,9120.0,5120.0,4.0
+ORD-1193,2026-06-21,South,Bengaluru,Retail Partner,Electronics,Smartwatch,5,4200,15,17850.0,7350.0,4.6
+ORD-1194,2026-06-21,East,Kolkata,Retail Partner,Fitness,Resistance Bands,7,600,5,3990.0,2590.0,4.1
+ORD-1195,2026-06-24,East,Bhubaneswar,Mobile App,Home,Desk Lamp,5,1200,10,5400.0,2900.0,4.3
+ORD-1196,2026-06-24,East,Guwahati,Online Store,Electronics,Bluetooth Speaker,14,1800,5,23940.0,12040.0,4.8
+ORD-1197,2026-06-24,South,Coimbatore,Mobile App,Home,Desk Lamp,18,1200,0,21600.0,12600.0,4.7
+ORD-1198,2026-06-28,West,Ahmedabad,Mobile App,Home,Coffee Maker,10,3800,0,38000.0,19000.0,3.9
+ORD-1199,2026-06-29,West,Mumbai,Mobile App,Home,Air Purifier,2,8500,5,16150.0,6950.0,4.6
+ORD-1200,2026-06-29,South,Coimbatore,Mobile App,Electronics,Bluetooth Speaker,12,1800,0,21600.0,11400.0,4.4
